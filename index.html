@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Movie Roleplay - Serveur Roleplay</title>
+    <meta property="og:image" content="banner.webp">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="stars"></div>
     <div class="stars2"></div>
     <div class="stars3"></div>
-    
+
     <div class="container">
         <!-- Navigation -->
         <nav class="navbar">
@@ -20,6 +21,13 @@
             </div>
             <div class="nav-links">
                 <a href="#home" class="nav-link">Accueil</a>
+                <a href="#reglement" class="nav-link">Règlement</a>
+                <a href="#entreprises" class="nav-link">Entreprises</a>
+                <a href="#medias" class="nav-link">Médias</a>
+                <a href="#code-penal" class="nav-link">Code pénal</a>
+                <a href="#candidatures" class="nav-link">Candidatures</a>
+                <a href="#pole-emploi" class="nav-link">Pôle Emploi</a>
+                <a href="#boutique" class="nav-link">Boutique</a>
                 <a href="#patchnotes" class="nav-link">Patch-Notes</a>
                 <a href="#features" class="nav-link">Fonctionnalités</a>
                 <a href="#join" class="nav-link">Rejoindre</a>
@@ -31,17 +39,291 @@
         <!-- Hero Section -->
         <section id="home" class="hero">
             <div class="hero-content">
-                <div class="hero-logo">
-                    <img src="logo.png" alt="Movie Roleplay Logo" class="main-logo">
+                <div class="hero-banner">
+                    <img src="banner.webp" alt="Movie Ouverture - Un serveur avec que de l'action" class="banner-img">
                 </div>
                 <h1 class="hero-title">Movie Roleplay</h1>
                 <p class="hero-subtitle">Vivez votre propre histoire</p>
                 <p class="hero-description">Découvrez une expérience de jeu de rôle immersive comme jamais auparavant. Créez votre personnage, vivez des aventures uniques et rejoignez une communauté passionnée.</p>
                 <div class="hero-buttons">
                     <a href="#join" class="cta-button primary">Rejoindre le Serveur</a>
-                    <a href="#patchnotes" class="cta-button secondary">Voir les Patch-Notes</a>
+                    <a href="#reglement" class="cta-button secondary">Lire le Règlement</a>
                 </div>
             </div>
+        </section>
+
+        <!-- Règlement Section -->
+        <section id="reglement" class="section">
+            <div class="section-header">
+                <span class="section-kicker">Le cadre de la ville</span>
+                <h2>Règlement</h2>
+                <p>Quatre règles simples tiennent la ville debout. Lisez-les avant votre arrivée.</p>
+            </div>
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <span class="rule-number">01</span>
+                    <h3>Le rôle avant tout</h3>
+                    <p>Votre personnage est défini par des choix, jamais par l'écran. Jouez votre rôle, pas le clavier.</p>
+                </div>
+                <div class="rule-card">
+                    <span class="rule-number">02</span>
+                    <h3>Une scène, une vie</h3>
+                    <p>Ce qui se passe en scène reste en scène et a des conséquences. Un adversaire n'est jamais un ennemi personnel.</p>
+                </div>
+                <div class="rule-card">
+                    <span class="rule-number">03</span>
+                    <h3>Respect et courage</h3>
+                    <p>Aucune insulte HRP, aucune fuite de RP, aucun abus de /me. Le courage se joue en scène, jamais dans le freeze.</p>
+                </div>
+                <div class="rule-card">
+                    <span class="rule-number">04</span>
+                    <h3>La ville se tient</h3>
+                    <p>Les maisons, les affaires et les réputations se construisent dans la durée. Ce que vous détruisez, vous devrez le reconstruire.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Entreprises Section -->
+        <section id="entreprises" class="section">
+            <div class="section-header">
+                <span class="section-kicker">Le tissu économique</span>
+                <h2>Entreprises</h2>
+                <p>Ouvrez votre affaire, gérez votre équipe et faites vivre l'économie de la ville.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🍽️</div>
+                    <h3>Restaurant</h3>
+                    <p>Cuisinez, servez et tenez la meilleure table de la ville.</p>
+                    <a href="#join" class="card-link">Ouvrir une affaire</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Mécano</h3>
+                    <p>Réparez, personnalisez et boostez les véhicules des habitants.</p>
+                    <a href="#join" class="card-link">Ouvrir une affaire</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏪</div>
+                    <h3>Supérette</h3>
+                    <p>Gérez les rayons et approvisionnez les habitants au quotidien.</p>
+                    <a href="#join" class="card-link">Ouvrir une affaire</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏠</div>
+                    <h3>Agence immobilière</h3>
+                    <p>Vendez et louez les biens de la ville aux nouveaux arrivants.</p>
+                    <a href="#join" class="card-link">Ouvrir une affaire</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎉</div>
+                    <h3>Boîte de nuit</h3>
+                    <p>Organisez les soirées qui font la réputation de Movie.</p>
+                    <a href="#join" class="card-link">Ouvrir une affaire</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚗</div>
+                    <h3>Concession</h3>
+                    <p>Présentez et vendez les véhicules neufs de la ville.</p>
+                    <a href="#join" class="card-link">Ouvrir une affaire</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Médias Section -->
+        <section id="medias" class="section">
+            <div class="section-header">
+                <span class="section-kicker">La voix de la ville</span>
+                <h2>Médias</h2>
+                <p>Photos, clips et reportages : la ville se raconte par ceux qui la filment.</p>
+            </div>
+            <div class="join-container">
+                <div class="join-card">
+                    <div class="join-icon">📸</div>
+                    <h3>Photo &amp; Vidéo</h3>
+                    <p>Partagez vos plus beaux moments de jeu et faites découvrir la ville.</p>
+                    <a href="#join" class="join-button">Partager un clip</a>
+                </div>
+                <div class="join-card">
+                    <div class="join-icon">🎙️</div>
+                    <h3>Interviews</h3>
+                    <p>Rencontrez les personnages qui font l'actualité de la ville.</p>
+                    <a href="#join" class="join-button">Proposer un sujet</a>
+                </div>
+                <div class="join-card">
+                    <div class="join-icon">📰</div>
+                    <h3>Journal local</h3>
+                    <p>Suivez les événements, les ouvertures et les faits divers de Movie.</p>
+                    <a href="#join" class="join-button">Rejoindre la rédaction</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Code pénal Section -->
+        <section id="code-penal" class="section">
+            <div class="section-header">
+                <span class="section-kicker">La justice de la ville</span>
+                <h2>Code pénal</h2>
+                <p>Les infractions et les sanctions appliquées en ville.</p>
+            </div>
+            <div class="law-table">
+                <div class="law-row law-head">
+                    <span>Infraction</span>
+                    <span>Amende</span>
+                    <span>Peine</span>
+                </div>
+                <div class="law-row">
+                    <span>Excès de vitesse</span>
+                    <span>500 €</span>
+                    <span>Retrait de permis</span>
+                </div>
+                <div class="law-row">
+                    <span>Conduite dangereuse</span>
+                    <span>1 000 €</span>
+                    <span>Fourrière</span>
+                </div>
+                <div class="law-row">
+                    <span>Trouble à l'ordre public</span>
+                    <span>1 500 €</span>
+                    <span>Garde à vue 10 min</span>
+                </div>
+                <div class="law-row">
+                    <span>Agression</span>
+                    <span>2 500 €</span>
+                    <span>Prison 15 min</span>
+                </div>
+                <div class="law-row">
+                    <span>Vol / Braquage</span>
+                    <span>5 000 €</span>
+                    <span>Prison 30 min</span>
+                </div>
+                <div class="law-row">
+                    <span>Kidnapping</span>
+                    <span>8 000 €</span>
+                    <span>Prison 45 min</span>
+                </div>
+                <div class="law-row">
+                    <span>Meurtre</span>
+                    <span>15 000 €</span>
+                    <span>Prison 60 min</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Candidatures Section -->
+        <section id="candidatures" class="section">
+            <div class="section-header">
+                <span class="section-kicker">Rejoignez l'équipe</span>
+                <h2>Candidatures</h2>
+                <p>Vous voulez intégrer le staff ou une entreprise ? Voici comment faire.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="rule-number">01</span>
+                    <h3>Rejoindre le Discord</h3>
+                    <p>Rejoignez le serveur Discord pour recevoir toutes les informations.</p>
+                </div>
+                <div class="step-card">
+                    <span class="rule-number">02</span>
+                    <h3>Remplir le formulaire</h3>
+                    <p>Présentez votre personnage, votre expérience et vos motivations.</p>
+                </div>
+                <div class="step-card">
+                    <span class="rule-number">03</span>
+                    <h3>Passer l'entretien</h3>
+                    <p>L'équipe vous contacte pour un entretien et vous donne sa réponse.</p>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="#join" class="cta-button primary">Postuler sur Discord</a>
+            </div>
+        </section>
+
+        <!-- Pôle Emploi Section -->
+        <section id="pole-emploi" class="section">
+            <div class="section-header">
+                <span class="section-kicker">Votre prochain job</span>
+                <h2>Pôle Emploi</h2>
+                <p>Des missions disponibles pour tous les habitants de Movie.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚕</div>
+                    <h3>Chauffeur VTC</h3>
+                    <p>2 500 € / jour</p>
+                    <a href="#join" class="card-link">Postuler</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Apprenti mécano</h3>
+                    <p>2 000 € / jour</p>
+                    <a href="#join" class="card-link">Postuler</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Agent de sécurité</h3>
+                    <p>2 200 € / jour</p>
+                    <a href="#join" class="card-link">Postuler</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍹</div>
+                    <h3>Serveur</h3>
+                    <p>1 800 € / jour</p>
+                    <a href="#join" class="card-link">Postuler</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Livreur</h3>
+                    <p>1 900 € / jour</p>
+                    <a href="#join" class="card-link">Postuler</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎤</div>
+                    <h3>Animateur</h3>
+                    <p>2 300 € / jour</p>
+                    <a href="#join" class="card-link">Postuler</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Boutique Section -->
+        <section id="boutique" class="section">
+            <div class="section-header">
+                <span class="section-kicker">Soutenir le serveur</span>
+                <h2>Boutique</h2>
+                <p>Des avantages pour vous, un serveur qui grandit grâce à vous.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>VIP Argent</h3>
+                    <p class="shop-price">5 €</p>
+                    <p>File d'attente prioritaire, badge Discord et 1 véhicule VIP.</p>
+                    <a href="#join" class="card-link">Commander sur Discord</a>
+                </div>
+                <div class="feature-card shop-featured">
+                    <div class="feature-icon">👑</div>
+                    <h3>VIP Or</h3>
+                    <p class="shop-price">10 €</p>
+                    <p>Tout VIP Argent + 2 véhicules VIP, maison personnalisée et accès aux événements.</p>
+                    <a href="#join" class="card-link">Commander sur Discord</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>VIP Platine</h3>
+                    <p class="shop-price">20 €</p>
+                    <p>Tout VIP Or + plaque personnalisée, entreprise prioritaire et accès anticipé aux mises à jour.</p>
+                    <a href="#join" class="card-link">Commander sur Discord</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎁</div>
+                    <h3>Pack Starter</h3>
+                    <p class="shop-price">3 €</p>
+                    <p>Trousse de départ, tenue exclusive et argent de démarrage.</p>
+                    <a href="#join" class="card-link">Commander sur Discord</a>
+                </div>
+            </div>
+            <div class="section-note">Les achats se font uniquement sur le Discord du serveur. Aucun paiement sur ce site.</div>
         </section>
 
         <!-- Patch Notes Section -->
@@ -123,27 +405,27 @@
         <!-- Join Section -->
         <section id="join" class="section join-section">
             <div class="section-header">
-                <h2>🚀 Rejoignez-nous</h2>
-                <p>Prêt à commencer votre aventure ?</p>
+                <h2>💬 Nous rejoindre !</h2>
+                <p>Entrez dans la ville : investigatez, construisez et bâtissez votre légende. L'équipe vous accueille et vous donne rendez-vous sur Discord.</p>
             </div>
             <div class="join-container">
                 <div class="join-card">
                     <div class="join-icon">💬</div>
                     <h3>Discord</h3>
                     <p>Rejoignez notre communauté Discord pour discuter et rester informé</p>
-                    <a href="#" class="join-button">Rejoindre le Discord</a>
+                    <a href="#join" class="join-button">Rejoindre le Discord</a>
                 </div>
                 <div class="join-card">
                     <div class="join-icon">📥</div>
                     <h3>Télécharger</h3>
                     <p>Téléchargez les fichiers nécessaires pour rejoindre le serveur</p>
-                    <a href="#" class="join-button">Télécharger FiveM</a>
+                    <a href="#join" class="join-button">Télécharger FiveM</a>
                 </div>
                 <div class="join-card">
                     <div class="join-icon">📖</div>
                     <h3>Guide</h3>
                     <p>Lisez notre guide pour bien débuter sur le serveur</p>
-                    <a href="#" class="join-button">Voir le Guide</a>
+                    <a href="#reglement" class="join-button">Lire le Règlement</a>
                 </div>
             </div>
         </section>
@@ -157,8 +439,17 @@
                 <div class="footer-links">
                     <h4>Liens Rapides</h4>
                     <a href="#home">Accueil</a>
+                    <a href="#reglement">Règlement</a>
+                    <a href="#entreprises">Entreprises</a>
+                    <a href="#medias">Médias</a>
+                    <a href="#code-penal">Code pénal</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Communauté</h4>
+                    <a href="#candidatures">Candidatures</a>
+                    <a href="#pole-emploi">Pôle Emploi</a>
+                    <a href="#boutique">Boutique</a>
                     <a href="#patchnotes">Patch-Notes</a>
-                    <a href="#features">Fonctionnalités</a>
                     <a href="#join">Rejoindre</a>
                 </div>
                 <div class="footer-contact">

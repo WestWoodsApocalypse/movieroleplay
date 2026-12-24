@@ -83,7 +83,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 40px;
+    padding: 15px 25px;
     background: rgba(10, 10, 26, 0.8);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(0, 188, 212, 0.3);
@@ -106,6 +106,7 @@ body {
 .nav-title {
     font-size: 1.5em;
     font-weight: bold;
+    white-space: nowrap;
     background: linear-gradient(90deg, var(--primary-blue), var(--primary-pink));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -1164,5 +1165,192 @@ body {
     
     .txadmin-config {
         flex-direction: column;
+    }
+}
+
+/* ==================== NEW SECTIONS (Règlement, Entreprises, Médias, Code pénal, Candidatures, Pôle Emploi, Boutique) ==================== */
+
+.hero-banner {
+    margin: 0 auto 40px;
+    max-width: 860px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 188, 212, 0.4);
+    box-shadow: 0 0 30px var(--glow-blue), 0 0 60px rgba(255, 64, 129, 0.25);
+}
+
+.banner-img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.nav-links {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px 2px;
+}
+
+.nav-link {
+    font-size: 0.85em;
+    padding: 8px 9px;
+    white-space: nowrap;
+}
+
+.section-kicker {
+    display: inline-block;
+    font-size: 0.8em;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--primary-pink);
+    margin-bottom: 10px;
+}
+
+.rules-grid,
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.rule-card,
+.step-card {
+    background: var(--container-bg);
+    padding: 30px 25px;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 188, 212, 0.3);
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.rule-card:hover,
+.step-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px var(--glow-blue);
+    border-color: var(--primary-pink);
+}
+
+.rule-number {
+    display: inline-block;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--primary-pink);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.rule-card h3,
+.step-card h3 {
+    color: var(--primary-blue);
+    margin-bottom: 12px;
+    font-size: 1.2em;
+}
+
+.rule-card p,
+.step-card p {
+    color: var(--text-grey);
+    line-height: 1.6;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--primary-pink);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95em;
+    transition: color 0.3s ease;
+}
+
+.card-link:hover {
+    color: var(--primary-blue);
+}
+
+.feature-card .card-link {
+    margin-top: 18px;
+}
+
+.shop-price {
+    font-size: 1.6em !important;
+    font-weight: bold;
+    color: var(--primary-pink) !important;
+    margin-bottom: 10px;
+}
+
+.feature-card.shop-featured {
+    border-color: var(--primary-pink);
+    box-shadow: 0 0 25px rgba(255, 64, 129, 0.35);
+}
+
+/* Code pénal */
+.law-table {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: var(--container-bg);
+    border: 1px solid rgba(0, 188, 212, 0.3);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.law-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 15px;
+    padding: 16px 25px;
+    border-bottom: 1px solid rgba(0, 188, 212, 0.2);
+    color: var(--text-grey);
+    transition: background 0.3s ease;
+}
+
+.law-row:last-child {
+    border-bottom: none;
+}
+
+.law-row:not(.law-head):hover {
+    background: rgba(0, 188, 212, 0.1);
+}
+
+.law-row.law-head {
+    background: rgba(0, 188, 212, 0.15);
+    color: var(--primary-blue);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85em;
+}
+
+.law-row span:nth-child(2) {
+    color: var(--primary-pink);
+    font-weight: bold;
+}
+
+.section-cta {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.section-note {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--text-grey);
+    font-size: 0.95em;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .hero-banner {
+        margin-bottom: 25px;
+    }
+
+    .law-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .law-row.law-head {
+        display: none;
     }
 }
